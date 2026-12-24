@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow,noarchive">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'self' blob:;style-src 'unsafe-inline' blob:;img-src blob: data:;connect-src 'self' blob:;font-src blob:;object-src 'none';form-action 'none';base-uri 'none'">
+<title>邀请函制作台 · 访问验证</title>
+<link rel="icon" href="data:,">
+<style id="entrance">
+*{box-sizing:border-box}body{background:#f5f7f3;color:#1e3730;font:16px/1.6 -apple-system,BlinkMacSystemFont,'PingFang SC','Microsoft YaHei',sans-serif;margin:0}
+.gate{display:grid;place-items:center;min-height:100vh;min-height:100svh;padding:24px 16px;background:radial-gradient(ellipse at 17% 75%,#e8f2eb,transparent 60%),radial-gradient(ellipse at 78% 22%,#fdf5e4,transparent 50%)}
+.card{width:min(100%,430px);border-radius:22px;background:#fff;box-shadow:0 16px 62px #254a3410,0 3px 7px #29402d06;overflow:hidden;border:1px solid #dfe6df}
+.art{height:128px;background:linear-gradient(140deg,#185848,#126752 68%,#20735d);display:grid;place-items:center;position:relative}
+.art svg{position:absolute;width:100%;height:100%;inset:0}.art svg+svg{width:91px;height:auto;inset:50% auto auto 50%;transform:translate(-50%,-50%)}
+form{padding:28px clamp(22px,6vw,37px) 24px}h1{font-size:1.68rem;letter-spacing:.04em;margin:0;text-align:center}
+p{margin:5px 0 24px;text-align:center;color:#67756e;font-size:.93rem}
+label{display:block;font-weight:600;font-size:.94rem;margin-bottom:8px}
+.field{display:flex;border:1px solid #c8d4cb;background:#fbfcfb;border-radius:10px;align-items:center;padding-left:14px}
+.field:focus-within{border-color:#18765f;box-shadow:0 0 0 3px #18765f15}
+input{font:inherit;outline:none;background:none;flex:1;min-width:0;color:#173e36;height:50px;padding:0;border:0}
+input::placeholder{color:#8e9a93;font-size:.94rem}
+button{cursor:pointer;font:inherit;background:none;border:0;display:flex;align-items:center;justify-content:center}
+#show{width:46px;height:46px;color:#5e746c}
+#unlock{background:#126752;border-radius:10px;min-height:50px;width:100%;font-weight:600;color:white;letter-spacing:.06em;margin:20px 0 15px}#unlock:hover{background:#0d5545}
+#unlock:disabled{opacity:.75}#hint{display:block;margin-top:10px;font-size:.9rem;color:#a74120}#hint:empty{display:none}
+small{color:#697970;font-size:.84rem;display:block;text-align:center}
+</style>
+<script src="entry.js" defer></script></head>
+<body><div class="gate"><section class="card">
+<div class="art" aria-hidden="true"><svg viewBox="0 0 430 128" preserveAspectRatio="none"><g id="tide" stroke="#e9d49e" stroke-width=".7" opacity=".38" fill="none"></g></svg>
+<svg viewBox="0 0 100 87"><defs><linearGradient id="g" x2="0.6" y2="1"><stop stop-color="#ffdf9e"/><stop offset="1" stop-color="#c78b46"/></linearGradient></defs>
+<path d="M10 35 46 7q4-3 8 0l36 28v39H10Z" fill="url(#g)"/>
+<rect x="19" y="14" width="62" height="58" rx="4" fill="#fff9ea"/>
+<path d="M50 20q1 10 12 12-11 1-12 12-1-11-12-12 11-2 12-12" fill="#ce9c4c"/>
+<path d="M10 35 50 59 90 35V74q0 4-5 4H15q-5 0-5-4Z" fill="#f8dba4"/>
+<path d="M10 76 46 50q4-3 8 0l36 26q-1 2-5 2H15q-4 0-5-2Z" fill="#fff0d0"/>
+<circle cx="50" cy="55" r="9" fill="#bc8233"/><circle cx="50" cy="55" r="6.6" fill="none" stroke="#ffda8a"/>
+</svg></div>
+<form id="login"><h1>邀请函制作台</h1><p>请输入主办方提供的访问密码</p>
+<label for="pass">访问密码</label><div class="field"><input id="pass" type="password" maxlength="128" required placeholder="请输入访问密码" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false"><button id="show" type="button" aria-label="显示密码"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><path d="M2 12Q12-4 22 12 12 28 2 12Z"/><circle cx="12" cy="12" r="3"/><path id="slash" d="M4 4l16 16"/></svg></button></div>
+<span id="hint" role="alert"></span><button id="unlock">进入制作台</button>
+<small>无需注册，嘉宾名单仅在本机处理</small>
+</form></section></div></body></html>
